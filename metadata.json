@@ -1,0 +1,5 @@
+{
+  "name": "TreadBeat",
+  "description": "An application to create custom treadmill speed curves synced with your local music library. This app simulates sending commands to a treadmill for an interactive workout experience.",
+  "requestFramePermissions": []
+}
